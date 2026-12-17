@@ -1,0 +1,30 @@
+# Исходные данные и расчёты
+data/
+.work/
+.cache/
+*.gz
+*.zip
+*.csv
+*.parquet
+*.npy
+*.npz
+*.part
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.cbm
+checkpoints/
+weights/
+# Локальная среда
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
